@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "آمال (Amal",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "آمال",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "amal-pwa",
+  "description": "إدارة حلقات القرآن الكريم - جامع الحسن"
+}
